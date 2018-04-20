@@ -1,0 +1,157 @@
+[TOC]
+
+# Introduction
+
+Welcome to the Contexta speech API. This API offers you a powerful API that can be used to translate Dutch audio into text. Our API is REST-based to match the latest standard of API design. Currently we only support Dutch, more languages will follow soon.
+
+Our service is asynchronous which means you upload the audio in one API call and get a transcriptionId in return while the transcription process is running on the server. By checking the status with the **/transcripts/status** service you can find out when the transcription is done and download it with the **transcripts/show**
+
+
+# Transcripts
+
+**URL:**
+
+```/transcripts/```
+
+**Description:**
+
+Manage and view audio transcriptions.
+
+## 1. Create
+
+**URL:**
+
+```/transcripts/create?lang=nl```
+
+* lang
+
+    Value can be one of: [ _en_, _nl_ ]. _nl_ is assumed when missing.
+
+
+
+**Description:**
+
+Upload new audio file to be transcribed. The file must honor the following conditions:
+
+* File format is __.wav__
+
+* File is mono channel, bitrate: 256k, sampling rate: 16khz, encoding: pcm_s16le
+
+**Method:**
+
+```POST```
+
+**Request Headers:**
+
+```
+Content-Type: multipart/form-data
+```
+
+**Request Body:**
+
+```javascript
+{
+"audio": <uploaded file>
+}
+```
+
+**Success Response:**
+```javascript
+{
+
+"data": {
+  "transciptId": <String id>
+  }
+}
+```
+
+**Error Response:**
+
+* Status 400: Audio field is empty.
+
+* Status 412: Upload file has size 0.
+
+* Status 401: API key not authorized to access this resource.
+
+* Status 403: 
+
+    * Authorization header is missing.
+    * Authorization header has incorrect format. see [Authorization](Authorization).
+
+* Status 500: Unknown server error.
+
+## 2. Status
+
+**URL:**
+
+```/transcripts/status/:transcript_id```
+
+**Description:**
+
+Check the status of the transcription process for a previously uploaded file
+
+**Method:**
+
+```GET```
+
+
+**Success Response:**
+```javascript
+{
+
+"data": {
+  "transciptId": <String id>,
+  "status": <one of (pending, inprogress, ready)>
+  }
+}
+```
+
+**Error Response:**
+
+* Status 404: Transcript with id <transcript_id> belonging to this client was not found.
+
+* Status 401: API key not authorized to access this resource.
+
+* Status 403: 
+
+    * Authorization header is missing.
+    * Authorization header has incorrect format. see [Authorization](Authorization).
+
+* Status 500: Unknown server error.
+
+## 3. Show
+
+**URL:**
+
+```/transcripts/show/:transcript_id```
+
+**Description:**
+
+Download xml file with the transcript of a previously uploaded audio.
+
+**Method:**
+
+```GET```
+
+
+**Success Response:**
+
+Response body is empty.
+
+Transcript xml file is included as an attachment.
+
+**Error Response:**
+
+* Status 404: Transcript with id <transcript_id> belonging to this client was not found.
+
+* Status 412: Transcript does not have status "ready" yet.
+
+* Status 401: API key not authorized to access this resource.
+
+* Status 403: 
+
+    * Authorization header is missing.
+    * Authorization header has incorrect format. see [Authorization](Authorization).
+
+
+* Status 500: Unknown server error.
