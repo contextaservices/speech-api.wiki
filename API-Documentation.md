@@ -76,7 +76,7 @@ Content-Type: multipart/form-data
 * Status 403: 
 
     * Authorization header is missing.
-    * Authorization header has incorrect format. see [Authorization](Authorization).
+    * Authorization header has incorrect format. see [Authorization](Authentication and Authorization).
 
 * Status 500: Unknown server error.
 
