@@ -32,7 +32,7 @@ Manage and view audio transcriptions.
 
 Upload new audio file to be transcribed. The file must honor the following conditions:
 
-* File format is __.wav__
+* File format is __.wav__, __.mp3__ or __.opus__
 
 * File is mono channel, bitrate: 256k, sampling rate: 16khz, encoding: pcm_s16le
 
