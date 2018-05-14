@@ -63,6 +63,7 @@ Requests to the create endpoint can provide an optional request body field `call
 {
 "transcriptUrl": <a url at which the transcript xml can be retreived.>
 "status": <DONE | FAILED>
+"data": <metadata object that was sent with the create request, returned as is>
 }
 ```
 
