@@ -6,7 +6,6 @@ Welcome to the Contexta speech API. This API offers you a powerful API that can 
 
 Our service is asynchronous which means you upload the audio in one API call and get a transcriptionId in return while the transcription process is running on the server. By checking the status with the **/transcripts/status** service you can find out when the transcription is done and download it with the **transcripts/show**
 
-
 # Transcripts
 
 **URL:**
@@ -52,7 +51,16 @@ Content-Type: multipart/form-data
 ```javascript
 {
 "audio": <uploaded file>
+"data": <a json object which is passed through as is to the callback url (if given) when transcript is done.>
+"callbackurl": <a post endpoint where a notification is sent when transcription is done.>
 }
+```
+
+**Callback URL**
+Requests to the create endpoint can provide an optional request body field `callbackurl` with a URL. Once the transcript is done, the callback url will receive a post request with body:
+```javascript
+"transcriptUrl": <a url at which the transcript xml can be retreived.>
+"status": <DONE | FAILED>
 ```
 
 **Success Response:**
