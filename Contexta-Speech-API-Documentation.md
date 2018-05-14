@@ -61,7 +61,7 @@ Content-Type: multipart/form-data
 Requests to the create endpoint can provide an optional request body field `callbackurl` with a URL. Once the transcript is done, the callback url will receive a post request with body:
 ```javascript
 {
-"transcriptUrl": <a url at which the transcript xml can be retreived.>
+"transcriptUrl": <a url at which the transcript xml can be retrieved.>
 "status": <DONE | FAILED>
 "data": <metadata object that was sent with the create request, returned as is>
 }
