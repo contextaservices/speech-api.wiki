@@ -6,6 +6,66 @@ Welcome to the Contexta Speech API. This API offers you a powerful service that 
 
 Our service is asynchronous which means you upload the audio in one API call and get a transcriptionId in return while the transcription process is running on the server. By checking the status with the **/transcripts/status** service you can find out when the transcription is done and download it with the **transcripts/show**
 
+# Decoders
+
+**URL:**
+
+```/decoders/```
+
+**Description:**
+
+List available decoders.
+
+## 1. List
+
+**URL:**
+
+```/decoders/```
+
+**Description:**
+
+Get a list of available decoders with a title and a simple description to choose from.
+
+**Method:**
+
+```GET```
+
+**Request Body:**
+
+```javascript
+{
+
+}
+```
+
+
+
+**Success Response:**
+```javascript
+{
+
+"data": 
+ decoders: [
+  "title": <String>,
+  "description": <String>,
+  "_id": <String>,
+  "lang": <String ISO code>,
+  ]
+}
+```
+
+**Error Response:**
+
+* Status 401: API key not authorized to access this resource.
+
+* Status 403: 
+
+    * Authorization header is missing.
+    * Authorization header has incorrect format. see [[Authentication and Authorization|Authentication and Authorization]].
+
+* Status 500: Unknown server error.
+
+
 # Transcripts
 
 **URL:**
