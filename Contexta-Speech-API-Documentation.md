@@ -14,7 +14,7 @@ Our service is asynchronous which means you upload the audio in one API call and
 
 **Description:**
 
-List available decoders.
+Access Contexta available decoders.
 
 ## 1. List
 
