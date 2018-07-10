@@ -6,6 +6,106 @@ Welcome to the Contexta Speech API. This API offers you a powerful service that 
 
 Our service is asynchronous which means you upload the audio in one API call and get a transcriptionId in return while the transcription process is running on the server. By checking the status with the **/transcripts/status** service you can find out when the transcription is done and download it with the **transcripts/show**
 
+# Clients
+
+**URL:**
+
+```/clients```
+
+**Description:**
+
+Client related endpoints
+
+## 1. Register
+
+**URL:**
+
+```/register```
+
+**Description:**
+
+Register as a new client
+
+**Method:**
+
+```POST```
+
+**Request Body:**
+
+```javascript
+{
+"name":String,
+"email":String,
+"password":String
+}
+```
+
+**Success Response:**
+```javascript
+{
+
+"data": {
+ "token": String,
+ "auth": String
+}
+}
+```
+
+**Error Response:**
+
+* Status 400: Missing required field from request body or password does not follow the requirements.
+
+Password must be at least 8 characters with one uppercase, one lowercase and one number
+
+* Status 500: Unknown server error.
+
+
+
+## 2. Login
+
+**URL:**
+
+```/login```
+
+**Description:**
+
+Register as a new client
+
+**Method:**
+
+```POST```
+
+**Request Body:**
+
+```javascript
+{
+"email":String,
+"password":String
+}
+```
+
+**Success Response:**
+```javascript
+{
+
+"data": {
+ "token": String,
+ "auth": String
+}
+}
+```
+
+**Error Response:**
+
+* Status 400: Missing required field from request body or password does not follow the requirements.
+
+Password must be at least 8 characters with one uppercase, one lowercase and one number
+
+* Status 403: Wrong email/password given
+
+* Status 500: Unknown server error.
+
+
 # Decoders
 
 **URL:**
