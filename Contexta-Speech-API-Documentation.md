@@ -46,7 +46,7 @@ Register as a new client
 
 "data": {
  "token": String,
- "auth": String
+ "auth": true/false
 }
 }
 ```
@@ -210,7 +210,8 @@ Content-Type: multipart/form-data
 "data": <a json object which is passed through as is to the callback url (if given) when transcript is done.>
 "callbackurl": <a post endpoint where a notification is sent when transcription is done.>
 "progressNotifications": < a post endpoint where a notification is sent when transcription progress changes.>
-"decoder": <String id of one of the decoders retreived by GET /decoders. If missing, standard dutch decoder is used>"
+"decoder": <String id of one of the decoders retreived by GET /decoders. If missing, standard dutch decoder is used>
+"numSpeakers": <number of speakers in the audio file (default 2)>
 }
 ```
 
@@ -225,6 +226,16 @@ Requests to the create endpoint can provide an optional request body field `call
 }
 ```
 
+**progressNotifications**
+
+Requests to the create endpoint can provide an optional request body field `progressNotifications` with a URL. When progress of the decoding process changes, the callback url will receive a post request with body:
+```javascript
+{
+"progress": <percentage of progress of the decoding process done.>
+"data": <metadata object that was sent with the create request, returned as is> 
+"message": <String with the format: "request progress report 90%">
+}
+```
 **Success Response:**
 ```javascript
 {
@@ -293,11 +304,48 @@ Check the status of the transcription process for a previously uploaded file
 
 **URL:**
 
+```/transcripts/:transcript_id```
+
+**Description:**
+
+Client is redirected to location of a json file with the transcript of a previously uploaded audio.
+
+**Method:**
+
+```GET```
+
+
+**Success Response (302):**
+
+Response body is empty.
+
+A redirect to the location of the transcript file with json format.
+
+**Error Response:**
+
+* Status 404: Transcript with id <transcript_id> belonging to this client was not found.
+
+* Status 412: Transcript does not have status "ready" yet.
+
+* Status 401: API key not authorized to access this resource.
+
+* Status 403: 
+
+    * Authorization header is missing.
+    * Authorization header has incorrect format. see [[Authentication and Authorization|Authentication and Authorization]].
+
+
+* Status 500: Unknown server error.
+
+## 4. Show (legacy)
+
+**URL:**
+
 ```/transcripts/show/:transcript_id```
 
 **Description:**
 
-Download xml file with the transcript of a previously uploaded audio.
+Client is redirected to location of a xml file with the transcript of a previously uploaded audio.
 
 **Method:**
 
@@ -308,7 +356,7 @@ Download xml file with the transcript of a previously uploaded audio.
 
 Response body is empty.
 
-Transcript xml file is included as an attachment.
+A redirect to the location of the transcript file with xml format.
 
 **Error Response:**
 
