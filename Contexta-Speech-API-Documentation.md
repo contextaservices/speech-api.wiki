@@ -20,7 +20,7 @@ Client related endpoints
 
 **URL:**
 
-```/register```
+```/clients/register```
 
 **Description:**
 
@@ -65,7 +65,7 @@ Password must be at least 8 characters with one uppercase, one lowercase and one
 
 **URL:**
 
-```/login```
+```/clients/login```
 
 **Description:**
 
