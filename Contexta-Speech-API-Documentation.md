@@ -210,7 +210,7 @@ Content-Type: multipart/form-data
 "data": <a json object which is passed through as is to the callback url (if given) when transcript is done.>
 "callbackurl": <a post endpoint where a notification is sent when transcription is done.>
 "progressNotifications": < a post endpoint where a notification is sent when transcription progress changes.>
-"decoder": <String id of one of the decoders retreived by GET /decoders. If missing, standard dutch decoder is used>
+"decoder": <String id of one of the decoders retreived by GET /decoders. If missing, standard Dutch decoder is used>
 "numSpeakers": <number of speakers in the audio file (default 2)>
 }
 ```
