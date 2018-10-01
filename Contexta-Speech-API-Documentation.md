@@ -36,7 +36,8 @@ Register as a new client
 {
 "name":String,
 "email":String,
-"password":String
+"password":String,
+"referral":String <existing client Id>
 }
 ```
 
@@ -152,6 +153,19 @@ Password must be at least 8 characters with one uppercase, one lowercase and one
 
 * Status 500: Unknown server error.
 
+## 4. me
+
+**URL:**
+
+```/me```
+
+**Description:**
+
+Retrieve info about the currently logged in client
+
+**Method:**
+
+```GET```
 
 
 # Decoders
@@ -163,6 +177,41 @@ Password must be at least 8 characters with one uppercase, one lowercase and one
 **Description:**
 
 Access Contexta available decoders.
+
+**Request Body:**
+
+```javascript
+{
+
+}
+```
+
+**Success Response:**
+```javascript
+{
+
+"data": 
+ {
+  "id": <String>,
+  "name": <String>,
+  "persistData": boolean,
+  }
+}
+```
+
+**Error Response:**
+
+* Status 401: API key not authorized to access this resource.
+
+* Status 403: 
+
+    * Authorization header is missing.
+    * Authorization header has incorrect format. see [[Authentication and Authorization|Authentication and Authorization]].
+
+* Status 500: Unknown server error.
+
+
+
 
 ## 1. List
 
