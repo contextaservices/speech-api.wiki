@@ -106,68 +106,6 @@ Password must be at least 8 characters with one uppercase, one lowercase and one
 
 * Status 500: Unknown server error.
 
-## 3. Change Password
-
-**URL:**
-
-```/clients/change_password```
-
-**Description:**
-
-Change password for the logged in client 
-
-**Method:**
-
-```POST```
-
-**Request Body:**
-
-```javascript
-{
-"oldPassword":String,
-"password":String
-}
-```
-
-**Success Response:**
-```javascript
-{
-
-"data": {
- "token": String,
- "auth": String
-}
-}
-```
-
-**Error Response:**
-
-* Status 400: Missing required field from request body or password does not follow the requirements.
-
-Password must be at least 8 characters with one uppercase, one lowercase and one number
-
-* Status 403: 
-* * Authorization header is missing.
-* * Authorization header has incorrect format. see [[Authentication and Authorization|Authentication and Authorization]].
-* * Wrong old password field
-
-* Status 500: Unknown server error.
-
-## 4. me
-
-**URL:**
-
-```/me```
-
-**Description:**
-
-Retrieve info about the currently logged in client
-
-**Method:**
-
-```GET```
-
-
 # Decoders
 
 **URL:**
