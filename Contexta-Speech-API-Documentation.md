@@ -225,7 +225,9 @@ Upload new audio file to be transcribed. The file must honor the following condi
 
 * File format is __.wav__, __.mp3__ or __.opus__
 
-* Bitrate is at least 32k and sampling rate at least 8khz, encoding: pcm_s16le
+* Encoding: pcm_s16le
+
+* Bitrate is at least 32k and sampling rate at least 8khz
 
 * For optimal performance of the speech recognition engine, we recommend a bitrate of 256k and sampling rate of 16khz
 
