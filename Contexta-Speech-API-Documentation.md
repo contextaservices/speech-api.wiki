@@ -223,7 +223,7 @@ Manage and view audio transcriptions.
 
 Upload new audio file to be transcribed. The file must honor the following conditions:
 
-* File format is __.wav__, __.mp3__ or __.opus__
+* File format is __.wav__, __.mp3__ or __.opus__ . Uncompressed formats are always preferred.
 
 * Encoding: pcm_s16le
 
@@ -231,7 +231,6 @@ Upload new audio file to be transcribed. The file must honor the following condi
 
 * For optimal performance of the speech recognition engine, we recommend a bitrate of 256k and sampling rate of 16khz
 
-* Also, uncompressed formats like wav are always preferred over compressed formats like mp3
 
 **Method:**
 
