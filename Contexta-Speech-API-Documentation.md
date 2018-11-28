@@ -256,8 +256,9 @@ Content-Type: multipart/form-data
 }
 ```
 
-**audioLink**
-For files that are too big to upload to the API directly (current limit is 256MB per file), clients can instead provide an audio file URI instead. The file will be download from the remote location and transcribed with no difference to using the audio field. If both `audio` and `audioLink` fields are provided, the uploaded file in field `audio` will be used and `audioLink` will be ignored. 
+**Audio Link**
+
+For files that are too big to upload to the API directly (current limit is 256MB per file), clients can instead provide an audio file URI instead. The file will be download from the remote location and transcribed as normal. If both `audio` and `audioLink` fields are provided, the uploaded file in field `audio` will be used and `audioLink` will be ignored. 
 
 **Callback URL**
 
