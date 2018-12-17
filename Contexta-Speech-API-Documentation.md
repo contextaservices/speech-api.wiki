@@ -255,10 +255,6 @@ Content-Type: multipart/form-data
 "numSpeakers": <number of speakers in the audio file (default 2)>
 }
 ```
-[//] "audioLink": <A URI that points to a hosted audio file. This can be used as an alternative to directly uploading a file.>
-[//] **Audio Link**
-[//]
-[//] For files that are too big to upload to the API directly (current limit is 256MB per file), clients can instead [//] provide an audio file URI instead. The file will be download from the remote location and transcribed as normal. If [//] both `audio` and `audioLink` fields are provided, the uploaded file in field `audio` will be used and `audioLink` [//] will be ignored. 
 
 **Callback URL**
 
