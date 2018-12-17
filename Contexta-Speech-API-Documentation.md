@@ -247,7 +247,7 @@ Content-Type: multipart/form-data
 ```javascript
 {
 "audio": <uploaded file>
-"audioLink": <A URI that points to a hosted audio file. This can be used as an alternative to directly uploading a file.>
+
 "data": <a json object which is passed through as is to the callback url (if given) when transcript is done.>
 "callbackurl": <a post endpoint where a notification is sent when transcription is done.>
 "progressNotifications": < a post endpoint where a notification is sent when transcription progress changes.>
@@ -255,15 +255,18 @@ Content-Type: multipart/form-data
 "numSpeakers": <number of speakers in the audio file (default 2)>
 }
 ```
-
-**Audio Link**
-
-For files that are too big to upload to the API directly (current limit is 256MB per file), clients can instead provide an audio file URI instead. The file will be download from the remote location and transcribed as normal. If both `audio` and `audioLink` fields are provided, the uploaded file in field `audio` will be used and `audioLink` will be ignored. 
+[//] "audioLink": <A URI that points to a hosted audio file. This can be used as an alternative to directly uploading a file.>
+[//] **Audio Link**
+[//]
+[//] For files that are too big to upload to the API directly (current limit is 256MB per file), clients can instead [//] provide an audio file URI instead. The file will be download from the remote location and transcribed as normal. If [//] both `audio` and `audioLink` fields are provided, the uploaded file in field `audio` will be used and `audioLink` [//] will be ignored. 
 
 **Callback URL**
 
 Requests to the create endpoint can provide an optional request body field `callbackurl` with a URL. Once the transcript is done, the callback url will receive a post request with body:
-```javascript
+```javascript**Audio Link**
+
+For files that are too big to upload to the API directly (current limit is 256MB per file), clients can instead provide an audio file URI instead. The file will be download from the remote location and transcribed as normal. If both `audio` and `audioLink` fields are provided, the uploaded file in field `audio` will be used and `audioLink` will be ignored. 
+
 {
 "transcriptUrl": <a url at which the transcript xml can be retrieved.>
 "status": <DONE | FAILED>
