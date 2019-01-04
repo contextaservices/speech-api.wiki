@@ -3,7 +3,7 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
 {
   "name": "02e0dd49e6dec6d360ef1718fe374ee7",     // file name (with no extension) 
 
-  "overall_conf": "0.94", 
+  "overall_conf": "0.94",                         // TODO
                         
   "path": "02e0dd49e6dec6d360ef1718fe374ee7.wav", // original file name (with extension)
 
