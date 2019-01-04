@@ -30,12 +30,6 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
       "spkid": "spk1",                            // The speaker id for this speech 
                                                   // segment.
 
-      "question": "False",                        // This attribute is true if the 
-                                                  // speech segment is a question. 
-                                                  // When this attribute is True, 
-                                                  // the segment should be punctuated
-                                                  // with a ? instead of a .
-
       "words": [                                  // An array of words said in this 
                                                   // speech segment
         {
