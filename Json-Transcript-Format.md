@@ -37,36 +37,6 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
           "conf": "0.77",
           "dur": "0.39",
           "stime": "3.55"
-        },
-        {
-          "text": "service",
-          "conf": "0.97",
-          "dur": "0.51",
-          "stime": "3.94"
-        },
-        {
-          "text": "je",
-          "conf": "1.00",
-          "dur": "0.15",
-          "stime": "4.57"
-        },
-        {
-          "text": "spreekt",
-          "conf": "1.00",
-          "dur": "0.30",
-          "stime": "4.72"
-        },
-        {
-          "text": "met",
-          "conf": "1.00",
-          "dur": "0.15",
-          "stime": "5.02"
-        },
-        {
-          "text": "Henk",
-          "conf": "1.00",
-          "dur": "0.27",
-          "stime": "5.17"
         }
       ]
     },
@@ -85,36 +55,6 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
           "conf": "1.00",
           "dur": "0.18",
           "stime": "7.84"
-        },
-        {
-          "text": "kan",
-          "conf": "1.00",
-          "dur": "0.12",
-          "stime": "8.02"
-        },
-        {
-          "text": "ik",
-          "conf": "1.00",
-          "dur": "0.06",
-          "stime": "8.14"
-        },
-        {
-          "text": "u",
-          "conf": "1.00",
-          "dur": "0.09",
-          "stime": "8.20"
-        },
-        {
-          "text": "mee",
-          "conf": "1.00",
-          "dur": "0.12",
-          "stime": "8.29"
-        },
-        {
-          "text": "helpen",
-          "conf": "1.00",
-          "dur": "0.36",
-          "stime": "8.41"
         }
       ]
   ]
