@@ -40,9 +40,13 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
                                                   // speech segment
         {
           "text": "goedemorgen",                  // The text of the word.
+
           "conf": "1.00",                         // TODO
-          "dur": "0.75",                          // duration of the word in seconds 
-          "stime": "2.23"                         // start time of the word in seconds since the begining of the audio.
+
+          "dur": "0.75",                          // duration of the word in seconds
+
+          "stime": "2.23"                         // start time of the word in seconds
+                                                  //  since the begining of the audio.
         },
         {
           "text": "inpakt",
