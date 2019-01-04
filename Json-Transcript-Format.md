@@ -2,24 +2,42 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
 ```javascript
 {
   "name": "02e0dd49e6dec6d360ef1718fe374ee7",     // file name (with no extension) 
-  "overall_conf": "0.94",                         
+
+  "overall_conf": "0.94", 
+                        
   "path": "02e0dd49e6dec6d360ef1718fe374ee7.wav", // original file name (with extension)
-  "word_count": "107",                            // total number of words in the conversation 
-  "SpeakerList": [                                // An array of speakers found in the conversation
+
+  "word_count": "107",                            // total number of words in the 
+                                                  // conversation 
+
+  "SpeakerList": [                                // An array of speakers found in 
+                                                  // the conversation
+
     {
-      "spkid": "spk1"                             // speaker id referenced by the speech segments
+      "spkid": "spk1"                             // speaker id referenced by the 
+                                                  // speech segments
     },
     {
       "spkid": "spk2"
     }
   ],
-  "SegmentList": [                                // An array of speech segments (sentences).
+  "SegmentList": [                                // An array of speech segments 
+                                                  // (sentences). Each segment
+                                                  // should be punctuated after
+                                                  // the last word.
+
     {
-      "spkid": "spk1",                            // The speaker id for this speech segment.
-      "question": "False",                        // This attribute is true if the speech segment is a question. ex: 
-                                                  // When this attribute is True, the segment should be punctuated
-                                                  // with a ?
-      "words": [                                  // An array of words said in this speech segment
+      "spkid": "spk1",                            // The speaker id for this speech 
+                                                  // segment.
+
+      "question": "False",                        // This attribute is true if the 
+                                                  // speech segment is a question. 
+                                                  // When this attribute is True, 
+                                                  // the segment should be punctuated
+                                                  // with a ? instead of a .
+
+      "words": [                                  // An array of words said in this 
+                                                  // speech segment
         {
           "text": "goedemorgen",                  // The text of the word.
           "conf": "1.00",                         // TODO
