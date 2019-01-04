@@ -46,7 +46,7 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
           "dur": "0.75",                          // duration of the word in seconds
 
           "stime": "2.23"                         // start time of the word in seconds
-                                                  //  since the begining of the audio.
+                                                  // since the begining of the audio.
         },
         {
           "text": "inpakt",
