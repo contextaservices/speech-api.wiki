@@ -29,6 +29,14 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
     {
       "spkid": "spk1",                            // The speaker id for this speech 
                                                   // segment.
+      
+      "question": "False",                        // Attribute to signal if this 
+                                                  // speech segment contains a 
+                                                  // question. Segments with this
+                                                  // attribute = True should be
+                                                  // punctuated with a ? instead of
+                                                  // a .
+      
 
       "words": [                                  // An array of words said in this 
                                                   // speech segment
