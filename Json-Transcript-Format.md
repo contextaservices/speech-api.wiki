@@ -3,7 +3,7 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
 {
   "name": "02e0dd49e6dec6d360ef1718fe374ee7",     // internal file name
 
-  "overall_conf": "0.94",                         // Average confidence score by the ASR system
+  "overall_conf": "0.94",                         // Average confidence score
                         
   "path": "02e0dd49e6dec6d360ef1718fe374ee7.wav", // internal file name (with extension)
 
@@ -43,7 +43,7 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
         {
           "text": "goedemorgen",                  // The text of the word.
 
-          "conf": "1.00",                         // Confidence score assigned by the ASR system
+          "conf": "1.00",                         // Confidence score
 
           "dur": "0.75",                          // duration of the word in seconds
 
