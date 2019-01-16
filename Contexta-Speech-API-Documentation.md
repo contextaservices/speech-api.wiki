@@ -321,7 +321,7 @@ Check the status of the transcription process for a previously uploaded file
 
 "data": {
   "transciptId": <String id>,
-  "status": <one of (pending, inprogress, ready)>
+  "status": <one of (PROCESSING, DONE, FAILED)>
   }
 }
 ```
