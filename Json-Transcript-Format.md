@@ -65,7 +65,7 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
       ]
     },
     {
-      "spkid": "spk1",
+      "spkid": "spk2",
       "question": "True",
       "words": [
         {
