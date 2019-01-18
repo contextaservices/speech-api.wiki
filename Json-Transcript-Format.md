@@ -1,20 +1,20 @@
 Transcripts return by the /transcripts/:transcriptId have the following format:
 ```javascript
 {
-  "name": "02e0dd49e6dec6d360ef1718fe374ee7",     // internal file name
+  "name": "02e0dd49e6dec6d360ef1718fe374ee7",     // Internal file name
 
   "overall_conf": "0.94",                         // Average confidence score
                         
-  "path": "02e0dd49e6dec6d360ef1718fe374ee7.wav", // internal file name (with extension)
+  "path": "02e0dd49e6dec6d360ef1718fe374ee7.wav", // Internal file name (with extension)
 
-  "word_count": "107",                            // total number of words in the 
+  "word_count": "107",                            // Total number of words in the 
                                                   // conversation 
 
   "SpeakerList": [                                // An array of speakers found in 
                                                   // the conversation
 
     {
-      "spkid": "spk1"                             // speaker id referenced by the 
+      "spkid": "spk1"                             // Speaker id referenced by the 
                                                   // speech segments
     },
     {
@@ -45,9 +45,9 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
 
           "conf": "1.00",                         // Confidence score
 
-          "dur": "0.75",                          // duration of the word in seconds
+          "dur": "0.75",                          // Duration of the word in seconds
 
-          "stime": "2.23"                         // start time of the word in seconds
+          "stime": "2.23"                         // Start time of the word in seconds
                                                   // since the begining of the audio.
         },
         {
