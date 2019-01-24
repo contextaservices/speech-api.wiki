@@ -3,7 +3,7 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
 {
   "name": "02e0dd49e6dec6d360ef1718fe374ee7",     // Internal file name
 
-  "overall_conf": "0.94",                         // Average confidence score
+  "overall_conf": "0.94",                         // Average confidence score [more info](Confidence Scores)
                         
   "path": "02e0dd49e6dec6d360ef1718fe374ee7.wav", // Internal file name (with extension)
 
@@ -43,7 +43,7 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
         {
           "text": "goedemorgen",                  // The text of the word.
 
-          "conf": "1.00",                         // Confidence score
+          "conf": "1.00",                         // Confidence score [more info](Confidence Scores)
 
           "dur": "0.75",                          // Duration of the word in seconds
 
