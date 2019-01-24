@@ -85,3 +85,4 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
 }
 ```
 * [More info about confidence scores]( Confidence Scores )
+[More info about confidence scores](Confidence Scores)
