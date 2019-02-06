@@ -247,6 +247,7 @@ Content-Type: multipart/form-data
 ```javascript
 {
 "audio": <uploaded file>
+*audioLink": <A link to a publicly hosted audio file. This can be used instead of uploading the audio directly>
 "data": <a json object which is passed through as is to the callback url (if given) when transcript is done.>
 "callbackurl": <a post endpoint where a notification is sent when transcription is done.>
 "progressNotifications": < a post endpoint where a notification is sent when transcription progress changes.>
@@ -264,6 +265,10 @@ Requests to the create endpoint can provide an optional request body field `call
 "data": <metadata object that was sent with the create request, returned as is>
 }
 ```
+
+**audioLink**
+
+This field can be used to provide the remote location of a publicaly hosted audio file. This field can be used as an alternative to the audio field. This allows files larger than the upload limit to be transcribed. If both the audio and audioLink field are present, the audio field is used and the audioLink field is ignored.
 
 **progressNotifications**
 
