@@ -247,7 +247,7 @@ Content-Type: multipart/form-data
 ```javascript
 {
 "audio": <uploaded file>
-"audioLink": <A link to a publicly hosted audio file. This can be used instead of uploading the audio directly>
+"audioLink": <A URL to a publicly hosted audio file. This is an alternative to the 'audio' field. The system will download the audio from this URL directly>
 "data": <a json object which is passed through as is to the callback url (if given) when transcript is done.>
 "callbackurl": <a post endpoint where a notification is sent when transcription is done.>
 "progressNotifications": < a post endpoint where a notification is sent when transcription progress changes.>
