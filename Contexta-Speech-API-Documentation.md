@@ -417,3 +417,44 @@ A redirect to the location of the transcript file with xml format.
 
 
 * Status 500: Unknown server error.
+
+## 5. List
+
+**URL:**
+
+```/transcripts```
+
+**Description:**
+
+List uploaded transcripts
+
+**Method:**
+
+```GET```
+
+*Query Params*
+
+```javascript
+limit=<number of results to return>
+skip=<number of results to skip (for paging)
+```
+
+
+
+**Success Response (200):**
+
+Response body is a list of transcript objects.
+
+**Error Response:**
+
+
+
+* Status 401: API key not authorized to access this resource.
+
+* Status 403: 
+
+    * Authorization header is missing.
+    * Authorization header has incorrect format. see [[Authentication and Authorization|Authentication and Authorization]].
+
+
+* Status 500: Unknown server error.
