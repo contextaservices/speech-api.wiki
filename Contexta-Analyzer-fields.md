@@ -41,14 +41,14 @@ example: 34.32
 ### metadata.silence_ratio
 The share of silences in the audio file. This is the total silence duration divided by the total audio duration.
 
-type: float
-example: 0.18
+* type: float
+* example: 0.18
 
 ### metadata.word_count
 Total number of words.
 
-type: integer
-example: 382
+* type: integer
+* example: 382
 
 
 ### metadata.talk_speed
@@ -76,24 +76,49 @@ example: 3.27
  
 
 
-Speaker metrics
+## Speaker metrics
 
-        "total_duration": 22.95,
-        "word_count": 77,
-        "talk_speed": 3.35,
-        "talk_ratio": 0.46
+These are speaker based performance metrics. 
+
+### metadata.total_duration
+Total duration in seconds.
+
+* type: float
+* example: 22.95
+
+### metadata.word_count
+Total number of words spoken by this speaker.
+
+type: integer
+example: 77
+
+### metadata.talk_speed
+The talking speed of this speaker, measured in average number of words per second.
+
+* type: float
+* example: 3.35
+
+### metadata.talk_ratio
+The part of the conversation in which this speaker is talking. 
+
+* type: float
+* example: 0.46
 
 
 ## Segment metrics
 
 
 ### question 
+This is a boolean setting that indicates whether the segment is a question, using a Contexta NLP model.
 
-“True” / “False”. 
+* type: string
+* possible values: [“True” , “False”]
 
 
 ### metadata.sentiment 
+Indicates what the sentiment of this segment was, using a Contexta NLP model.
 
-“positive”  / “negative”
+* type: string
+* possible values: [“positive”, "neutral", “negative”]
 
 
