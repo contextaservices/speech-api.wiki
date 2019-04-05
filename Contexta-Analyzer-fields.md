@@ -10,6 +10,8 @@ Contexta Analyzer analyzes transcriptions of business phone calls and provides a
 
 ## Full conversation metrics
 
+Fields containing information about the full conversation.
+
 ### metadata.keywords
 This field contains the most important keywords or phrases from the conversation.
 
@@ -68,15 +70,21 @@ The average number of words per second.
 
 
 ### sentiment_pos_count
+The number of positive segments in this conversation.
 
+* type: integer
+* example: 3
 
 ### sentiment_neg_count
+The number of negative segments in this conversation.
 
+* type: integer
+* example: 1
 
 
 ## Speaker metrics
 
-These are speaker based performance metrics. 
+These are speaker based performance metrics. These can be found in the **SpeakerList** section of the transcription for each individual speaker.
 
 ### metadata.total_duration
 Total duration in seconds.
@@ -107,7 +115,7 @@ The part of the conversation in which this speaker is talking.
 
 
 ### question 
-This is a boolean setting that indicates whether the segment is a question, using a Contexta NLP model.
+A boolean setting that indicates whether the segment is a question, using a Contexta NLP model.
 
 * type: string
 * possible values: [“True” , “False”]
