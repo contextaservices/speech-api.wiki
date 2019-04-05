@@ -11,10 +11,12 @@ Contexta Analyzer analyzes transcriptions of business phone calls and provides a
 ## Full conversation metrics
 
 ### metadata.keywords
+This field contains the most important keywords or phrases from the conversation.
 
+* type: array
 
 example:
-
+{
 [
       "online energie vergelijker",
       "vorig jaar",
@@ -23,18 +25,21 @@ example:
       "bepalen hoeveel",
       "oxxio loopt",
 ]
+}
 
 
 ### metadata.total_duration
 Total duration in seconds. 
 
-example: 65.55
+* type: float
+* example: 65.55
 
 ### metadata.total_silence
 
 Total duration of silences in this file in seconds
 
-example: 34.32
+* type: float
+* example: 34.32
 
 
 
@@ -54,8 +59,8 @@ Total number of words.
 ### metadata.talk_speed
 The average number of words per second.
 
-type: float
-example: 3.27
+* type: float
+* example: 3.27
     
 ### metadata.num_speakers
 
@@ -67,13 +72,6 @@ example: 3.27
 
 ### sentiment_neg_count
 
-
-    "num_speakers": 2,
-   "sentiment_score" : "positive",
-   “sentiment_pos_count” : 3,
-"sentiment_neg_count" : 48
-  }
- 
 
 
 ## Speaker metrics
@@ -89,8 +87,8 @@ Total duration in seconds.
 ### metadata.word_count
 Total number of words spoken by this speaker.
 
-type: integer
-example: 77
+* type: integer
+* example: 77
 
 ### metadata.talk_speed
 The talking speed of this speaker, measured in average number of words per second.
