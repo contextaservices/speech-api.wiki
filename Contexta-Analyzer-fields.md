@@ -74,9 +74,8 @@ The number of speaker in the conversation.
 The overall (aggregated) sentiment in the conversation, using a Contexta NLP model.
 
 * type: string
-* possible values: [“negative”]
+* possible values: [“negative”, "positive"]
 
-This field is only present if there is more than 3 negative segments in the file.
 
 ### metadata.sentiment_pos_count
 The number of positive segments in this conversation.
