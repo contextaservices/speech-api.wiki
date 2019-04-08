@@ -69,20 +69,22 @@ The average number of words per second.
 The number of speaker in the conversation.
 
 
-### sentiment_score
+### metadata.sentiment_score
 
 The overall (aggregated) sentiment in the conversation, using a Contexta NLP model.
 
 * type: string
-* possible values: [“positive”, "neutral", “negative”]
+* possible values: [“negative”]
 
-### sentiment_pos_count
+This field is only present if there is more than 3 negative segments in the file.
+
+### metadata.sentiment_pos_count
 The number of positive segments in this conversation.
 
 * type: integer
 * example: 3
 
-### sentiment_neg_count
+### metadata.sentiment_neg_count
 The number of negative segments in this conversation.
 
 * type: integer
@@ -93,25 +95,25 @@ The number of negative segments in this conversation.
 
 These are speaker based performance metrics. These can be found in the **SpeakerList** section of the transcription for each individual speaker.
 
-### metadata.total_duration
+### [speaker].metadata.total_duration
 Total duration in seconds.
 
 * type: float
 * example: 22.95
 
-### metadata.word_count
+### [speaker].metadata.word_count
 Total number of words spoken by this speaker.
 
 * type: integer
 * example: 77
 
-### metadata.talk_speed
+### [speaker].metadata.talk_speed
 The talking speed of this speaker, measured in average number of words per second.
 
 * type: float
 * example: 3.35
 
-### metadata.talk_ratio
+### [speaker].metadata.talk_ratio
 The part of the conversation in which this speaker is talking. 
 
 * type: float
@@ -122,17 +124,19 @@ The part of the conversation in which this speaker is talking.
 
 These are meta data that apply to a specific segment. These can be found in the **SegmentList** section of the transcription.
 
-### question 
+### [segment].question 
 A boolean setting that indicates whether the segment is a question, using a Contexta NLP model.
 
 * type: string
 * possible values: [“True” , “False”]
 
 
-### metadata.sentiment 
+### [segment].metadata.sentiment 
 Indicates what the sentiment of this segment was, using a Contexta NLP model.
 
-* type: string
-* possible values: [“positive”, "neutral", “negative”]
+* type: integer
+* possible values: [-1, 0, 1]
+
+The values correspond to negative, neutral and positive sentiments. 
 
 
