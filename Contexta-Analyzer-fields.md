@@ -42,6 +42,7 @@ Total duration of silences in this file in seconds.
 * type: float
 * example: 34.32
 
+Silence is defined as a period of no speech lasting for 5 seconds or longer.
 
 ### metadata.silence_ratio
 The share of silences in the audio file. This is the total silence duration divided by the total audio duration and is.
