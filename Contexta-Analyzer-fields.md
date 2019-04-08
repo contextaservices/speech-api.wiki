@@ -1,11 +1,11 @@
 # Contexta Analyzer Fields
 
 
-Contexta Analyzer analyzes transcriptions of business phone calls and provides a list of additional (meta) field in each transcription that give more insight into the content of the conversation as well as some performance benchmarks for the speaker. The metrics are placed on three different levels:
+Contexta Analyzer analyzes transcriptions of (business) phone calls and adds additional (meta) fields to the transcript that give more insights about the conversation. Usually the meta data either provide information about the content of the conversation or they are performance benchmarks for the speaker. The meta data can be placed on three different levels in the transcription:
 
-1. Full conversation metrics
-1. Speaker metrics
-1. Segment metrics
+1. Meta data about the full conversation
+1. Meta data for every speaker
+1. Meta data for every segment
 
 
 ## Full conversation metrics
@@ -31,7 +31,7 @@ example:
 
 
 ### metadata.total_duration
-Total duration in seconds. 
+Total duration of the conversation in seconds. 
 
 * type: float
 * example: 65.55
@@ -44,12 +44,12 @@ Total duration of silences in this file in seconds
 * example: 34.32
 
 
-
 ### metadata.silence_ratio
-The share of silences in the audio file. This is the total silence duration divided by the total audio duration.
+The share of silences in the audio file. This is the total silence duration divided by the total audio duration and is.
 
 * type: float
 * example: 0.18
+
 
 ### metadata.word_count
 Total number of words.
@@ -66,8 +66,15 @@ The average number of words per second.
     
 ### metadata.num_speakers
 
+The number of speaker in the conversation.
+
+
 ### sentiment_score
 
+The overall (aggregated) sentiment in the conversation, using a Contexta NLP model.
+
+* type: string
+* possible values: [“positive”, "neutral", “negative”]
 
 ### sentiment_pos_count
 The number of positive segments in this conversation.
