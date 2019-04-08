@@ -20,12 +20,11 @@ This field contains the most important keywords or phrases from the conversation
 example:
 {
 [
-      "online energie vergelijker",
-      "vorig jaar",
-      "variabel tarief",
-      "energiecontract vullen",
-      "bepalen hoeveel",
-      "oxxio loopt",
+      "compare energy online",
+      "last year",
+      "variable costs",
+      "get a new energy contract",
+      "what's the price",
 ]
 }
 
@@ -38,7 +37,7 @@ Total duration of the conversation in seconds.
 
 ### metadata.total_silence
 
-Total duration of silences in this file in seconds
+Total duration of silences in this file in seconds.
 
 * type: float
 * example: 34.32
