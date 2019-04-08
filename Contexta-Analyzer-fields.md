@@ -84,12 +84,15 @@ The number of positive segments in this conversation.
 * type: integer
 * example: 3
 
+This field is only present if there is at least 1 positive segment.
+
 ### metadata.sentiment_neg_count
 The number of negative segments in this conversation.
 
 * type: integer
 * example: 1
 
+This field is only present if there is at least 1 negative segment.
 
 ## Speaker metrics
 
