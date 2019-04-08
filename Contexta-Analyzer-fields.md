@@ -118,8 +118,9 @@ The part of the conversation in which this speaker is talking.
 * example: 0.46
 
 
-## Segment metrics
+## Segment meta data
 
+These are meta data that apply to a specific segment. These can be found in the **SegmentList** section of the transcription.
 
 ### question 
 A boolean setting that indicates whether the segment is a question, using a Contexta NLP model.
