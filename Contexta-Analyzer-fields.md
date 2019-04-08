@@ -24,7 +24,7 @@ example:
       "last year",
       "variable costs",
       "get a new energy contract",
-      "what's the price",
+      "what's the price"
 ]
 }
 
