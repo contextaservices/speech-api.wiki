@@ -8,7 +8,7 @@ Our service is asynchronous which means you upload the audio in one API call and
 
 # Clients
 
-**URL:**C
+**URL:**
 
 ```/clients```
 
@@ -105,6 +105,55 @@ Password must be at least 8 characters with one uppercase, one lowercase and one
 * Status 403: Wrong email/password given
 
 * Status 500: Unknown server error.
+
+## 4. Me
+
+**URL:**
+
+```/clients/me```
+
+
+
+**Description:**
+
+Retrieve information about the logged in client
+
+**Method:**
+
+```GET```
+
+**Request Headers:**
+
+**Request Body:**
+Empty
+
+**Success Response:**
+```javascript
+{
+
+"data": {
+  "name": <String name of the client>,
+  "persistData": <Boolean showing if the client audio data is persisted.>
+  "remainingCreditInSeconds":<Number of audio seconds that the client can still upload.>
+  }
+}
+```
+
+**Error Response:**
+
+* Status 400: Audio field is empty.
+
+* Status 412: Upload file has size 0.
+
+* Status 401: API key not authorized to access this resource.
+
+* Status 403: 
+
+    * Authorization header is missing.
+    * Authorization header has incorrect format. see [[Authentication and Authorization|Authentication and Authorization]].
+
+* Status 500: Unknown server error.
+
 
 # Decoders
 
