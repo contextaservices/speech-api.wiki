@@ -157,44 +157,6 @@ Empty
 
 # Decoders
 
-**URL:**
-
-```/decoders/```
-
-**Description:**
-
-Access Contexta available decoders.
-
-**Method:**
-
-```GET```
-
-**Success Response:**
-```javascript
-{
-
-"data": 
- {
-  "id": <String>,
-  "name": <String>,
-  "persistData": boolean,
-  }
-}
-```
-
-**Error Response:**
-
-* Status 401: API key not authorized to access this resource.
-
-* Status 403: 
-
-    * Authorization header is missing.
-    * Authorization header has incorrect format. see [[Authentication and Authorization|Authentication and Authorization]].
-
-* Status 500: Unknown server error.
-
-
-
 
 ## 1. List
 
