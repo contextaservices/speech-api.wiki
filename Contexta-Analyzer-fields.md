@@ -45,7 +45,7 @@ Total duration of silences in this file in seconds.
 Silence is defined as a period of no speech lasting for 5 seconds or longer.
 
 ### metadata.silence_ratio
-The share of silences in the audio file. This is the total silence duration divided by the total audio duration and is.
+The share of silences in the audio file. This is the total silence duration divided by the total audio duration and is. A high silence ratio can be an indicator for problems.
 
 * type: float
 * example: 0.18
