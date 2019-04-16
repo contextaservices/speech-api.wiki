@@ -393,7 +393,7 @@ Check the status of the transcription process for a previously uploaded file
 
 * Status 500: Unknown server error.
 
-## 3. Show
+## 3. Get
 
 **URL:**
 
