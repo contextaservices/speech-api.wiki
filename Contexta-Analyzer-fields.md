@@ -13,7 +13,7 @@ Contexta Analyzer analyzes transcriptions of (business) phone calls and adds add
 Fields containing information about the full conversation.
 
 ### metadata.keywords
-This field contains the most important keywords or phrases from the conversation.
+This field contains the most important keywords or phrases from the conversation, using a Contexta NLP model.
 
 * type: array
 
