@@ -2,7 +2,7 @@ Contexta Analyzer analyzes transcriptions of (business) phone calls and adds add
 
 # Access to Analyzer
 
-Clients with a Contexta Analyzer subscription can access the transcription and scores via the `/transcripts/:transcriptId` [[endpoint|Contexta-Speech-API-Documentation]]. 
+Clients with a Contexta Analyzer subscription can access the transcription and scores via the `/transcripts/:transcriptId` [[endpoint|Contexta-Speech-API-Documentation#3-get]]. 
 
 # Analyzer fields
 
