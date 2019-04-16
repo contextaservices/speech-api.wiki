@@ -1,4 +1,5 @@
-Transcripts return by the `/transcripts/:transcriptId` have the following format:
+Transcripts return by the `/transcripts/:transcriptId` [service](Contexta-Speech-API-Documentation#3-get) have the following format:
+
 ```javascript
 {
   "name": "02e0dd49e6dec6d360ef1718fe374ee7",     // Internal file name
