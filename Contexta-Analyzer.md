@@ -1,12 +1,19 @@
 # Contexta Analyzer
 
 
-Contexta Analyzer analyzes transcriptions of (business) phone calls and adds additional (meta) fields to the transcript that give more insights about the conversation. Meta data fields can be performance benchmarks for agents or give more insights about the content of the conversation. The meta data can be placed on three different levels in the transcription:
+Contexta Analyzer analyzes transcriptions of (business) phone calls and adds additional (meta) fields to the transcript that give more insights about the conversation. Meta data fields can be performance benchmarks for agents or give more insights about the content of the conversation. 
+
+# Access to Analyzer
+
+Clients with a Contexta Analyzer subscription can access the transcription and scores via the /transcripts endpoint. 
+
+# Analyzer fields
+
+The meta data can be placed on three different levels in the transcription:
 
 1. Meta data about the full conversation
 1. Meta data for every speaker
 1. Meta data for every segment
-
 
 ## Full conversation metrics
 
