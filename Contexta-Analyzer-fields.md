@@ -66,7 +66,7 @@ The average number of words per second.
     
 ### metadata.num_speakers
 
-The number of speaker in the conversation.
+The number of speakers in the conversation.
 
 
 ### metadata.sentiment_score
