@@ -1,4 +1,4 @@
-Transcripts return by the /transcripts/:transcriptId have the following format:
+Transcripts return by the `/transcripts/:transcriptId` have the following format:
 ```javascript
 {
   "name": "02e0dd49e6dec6d360ef1718fe374ee7",     // Internal file name
@@ -85,3 +85,7 @@ Transcripts return by the /transcripts/:transcriptId have the following format:
 }
 ```
 *[More info about confidence scores](https://github.com/contextaservices/speech-api/wiki/Confidence-Scores)
+
+
+## Contexta Analyzer
+A subscription to Contexta Analyzer will also make [[meta data fields|Contexta-Analyzer]] visible.
