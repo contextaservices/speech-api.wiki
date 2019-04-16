@@ -55,7 +55,6 @@ The share of silences in the audio file. This is the total silence duration divi
 Total number of words.
 
 * type: integer
-* example: 382
 
 
 ### metadata.talk_speed
@@ -81,7 +80,6 @@ The overall (aggregated) sentiment in the conversation, using a Contexta NLP mod
 The number of positive segments in this conversation.
 
 * type: integer
-* example: 3
 
 This field is only present if there is at least 1 positive segment.
 
@@ -89,13 +87,29 @@ This field is only present if there is at least 1 positive segment.
 The number of negative segments in this conversation.
 
 * type: integer
-* example: 1
 
 This field is only present if there is at least 1 negative segment.
 
 ## Speaker metrics
 
 These are speaker based performance metrics. These can be found in the **SpeakerList** section of the transcription for each individual speaker.
+
+### [speaker].metadata.keywords
+This field contains the most important keywords or phrases from the conversation, using a Contexta NLP model.
+
+* type: array
+
+example:
+{
+[
+      "compare energy online",
+      "last year",
+      "variable costs",
+      "get a new energy contract",
+      "what's the price"
+]
+}
+
 
 ### [speaker].metadata.total_duration
 Total duration in seconds.
@@ -121,6 +135,27 @@ The part of the conversation in which this speaker is talking.
 * type: float
 * example: 0.46
 
+### [speaker].metadata.sentiment_score
+
+The overall (aggregated) sentiment in the conversation, using a Contexta NLP model.
+
+* type: string
+* possible values: [“negative”, "positive"]
+
+
+### [speaker].metadata.sentiment_pos_count
+The number of positive segments in this conversation.
+
+* type: integer
+
+This field is only present if there is at least 1 positive segment.
+
+### [speaker].metadata.sentiment_neg_count
+The number of negative segments in this conversation.
+
+* type: integer
+
+This field is only present if there is at least 1 negative segment.
 
 ## Segment meta data
 
