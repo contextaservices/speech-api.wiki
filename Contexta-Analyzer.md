@@ -1,4 +1,4 @@
-# Contexta Analyzer Fields
+# Contexta Analyzer
 
 
 Contexta Analyzer analyzes transcriptions of (business) phone calls and adds additional (meta) fields to the transcript that give more insights about the conversation. Meta data fields can be performance benchmarks for agents or give more insights about the content of the conversation. The meta data can be placed on three different levels in the transcription:
