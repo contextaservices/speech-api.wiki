@@ -165,13 +165,9 @@ Empty
 
 Access Contexta available decoders.
 
-**Request Body:**
+**Method:**
 
-```javascript
-{
-
-}
-```
+```GET```
 
 **Success Response:**
 ```javascript
