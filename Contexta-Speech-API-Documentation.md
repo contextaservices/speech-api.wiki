@@ -172,15 +172,6 @@ Get a list of available decoders with a title and a simple description to choose
 
 ```GET```
 
-**Request Body:**
-
-```javascript
-{
-
-}
-```
-
-
 
 **Success Response:**
 ```javascript
