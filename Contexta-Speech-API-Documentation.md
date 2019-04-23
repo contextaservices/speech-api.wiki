@@ -106,7 +106,7 @@ Password must be at least 8 characters with one uppercase, one lowercase and one
 
 * Status 500: Unknown server error.
 
-## 4. Me
+## 3. Me
 
 **URL:**
 
