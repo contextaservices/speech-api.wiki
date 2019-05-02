@@ -132,9 +132,10 @@ Empty
 {
 
 "data": {
+  "id": <string id of the client>
+  "email": <email of the client if available>
   "name": <String name of the client>,
   "persistData": <Boolean showing if the client audio data is persisted.>
-  "remainingCreditInSeconds":<Number of audio seconds that the client can still upload.>
   }
 }
 ```
