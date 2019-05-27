@@ -365,7 +365,7 @@ Client is redirected to location of a json file with the transcript of a previou
 Response body is empty.
 
 A redirect to the location of the transcript file with json format.
-One following the redirect, clients must not provide the authorization header given to the GET endpoint.
+When following the redirect, clients must not provide the authorization header given to the GET endpoint.
 The authorization header is required in the first request but will cause the second request to fail.
 
 **Error Response:**
@@ -404,7 +404,7 @@ Client is redirected to location of a xml file with the transcript of a previous
 Response body is empty.
 
 A redirect to the location of the transcript file with xml format.
-One following the redirect, clients must not provide the authorization header given to the GET endpoint.
+When following the redirect, clients must not provide the authorization header given to the GET endpoint.
 The authorization header is required in the first request but will cause the second request to fail.
 
 **Error Response:**
