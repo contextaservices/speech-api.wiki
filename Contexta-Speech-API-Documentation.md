@@ -249,7 +249,6 @@ Content-Type: multipart/form-data
 "audioLink": <A URL to a publicly hosted audio file. This is an alternative to the 'audio' field. The system will download the audio from this URL directly>
 "data": <a json object which is passed through as is to the callback url (if given) when transcript is done.>
 "callbackurl": <a post endpoint where a notification is sent when transcription is done.>
-"progressNotifications": < a post endpoint where a notification is sent when transcription progress changes.>
 "decoder": <String id of one of the decoders retreived by GET /decoders. If missing, standard Dutch decoder is used>
 "numSpeakers": <number of speakers in the audio file (default 2)>
 }
@@ -271,16 +270,6 @@ Requests to the create endpoint can provide an optional request body field `call
 
 This field can be used to provide the remote location of a publicaly hosted audio file. This field can be used as an alternative to the audio field. This allows files larger than the upload limit to be transcribed. If both the audio and audioLink field are present, the audio field is used and the audioLink field is ignored.
 
-**progressNotifications**
-
-Requests to the create endpoint can provide an optional request body field `progressNotifications` with a URL. When progress of the decoding process changes, the callback url will receive a post request with body:
-```javascript
-{
-"progress": <percentage of progress of the decoding process done.>
-"data": <metadata object that was sent with the create request, returned as is> 
-"message": <String with the format: "request progress report 90%">
-}
-```
 **Success Response:**
 ```javascript
 {
