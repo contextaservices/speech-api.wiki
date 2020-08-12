@@ -74,11 +74,17 @@ The number of speakers in the conversation.
 
 ### metadata.sentiment_score
 
-The overall (aggregated) sentiment in the conversation, using a Contexta NLP model.
+The overall (aggregated) sentiment in the conversation, using a Contexta NLP model. If missing, no sentiment was detected on the conversation level.
 
 * type: string
 * possible values: [“negative”, "positive"]
 
+This field is only present if an overall sentiment on conversation level is detected.
+
+### metadata.overtalk_duration
+The total number of seconds in which speech is detected by both speakers. Only works for dual channel files.
+
+* type: float
 
 ### metadata.sentiment_pos_count
 The number of positive segments in this conversation.
