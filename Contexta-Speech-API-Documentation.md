@@ -456,6 +456,7 @@ Response body is a list of transcript objects.
 # Metadata
 
 **URL:**
+
 `/metadata`
 
 **Description**
@@ -465,6 +466,7 @@ Only available for customers with a C360:Core license.
 ## 1. Create
 
 **URL:**
+
 `/`
 
 **Description**
@@ -477,6 +479,7 @@ all other columns are treated as custom metadata and are associated with the aud
 If the metadata for a specific audio file has been provided by the time the file is transcribed, both the metadata and transcription are sent to the customer's C360:Core installation to be displayed.
 
 **Method**
+
 `POST`
 
 **Success Response (200):**
