@@ -452,3 +452,48 @@ Response body is a list of transcript objects.
 
 
 * Status 500: Unknown server error.
+
+# Metadata
+
+**URL:**
+`/metadata`
+
+**Description**
+provide additional metadata for audio files uploaded to the speech-to-text API so they can be displayed in the C360 Dashboard.
+Only available for customers with a C360:Core license.
+
+## 1. Create
+
+**URL:**
+`/`
+
+**Description**
+Upload a CSV file containing metadata records for multiple audio files. The CSV is expected to use a single CSV row to represent the metadata of a single audio file. The CSV file can have as many columns as desired, where each column represents a metadata field. However,
+a CSV is required to have at least the following two columns:
+* id: This column is used to match the CSV row with the audio file. The id field value must be the audio file name without the extension.
+* created_at: This column provides the date the audio file was recorded and must have the format YYYY-mm-dd HH:MM:SS
+all other columns are treated as custom metadata and are associated with the audio file as is.
+
+If the metadata for a specific audio file has been provided by the time the file is transcribed, both the metadata and transcription are sent to the customer's C360:Core installation to be displayed.
+
+**Method**
+`POST`
+
+**Success Response (200):**
+
+Response body is a success message.
+
+**Error Response:**
+
+* Status 404: Transcript with id <transcript_id> belonging to this client was not found.
+
+* Status 412: Transcript does not have status "ready" yet.
+
+* Status 401: API key not authorized to access this resource.
+
+* Status 403: 
+
+    * Authorization header is missing.
+    * Authorization header has incorrect format. see [[Authentication and Authorization|Authentication and Authorization]].
+
+* Status 500: Unknown server error.
