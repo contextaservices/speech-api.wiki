@@ -70,7 +70,7 @@ Password must be at least 8 characters with one uppercase, one lowercase and one
 
 **Description:**
 
-Register as a new client
+Login as a new client
 
 **Method:**
 
