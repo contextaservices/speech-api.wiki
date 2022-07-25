@@ -373,46 +373,8 @@ The authorization header is required in the first request but will cause the sec
 
 * Status 500: Unknown server error.
 
-## 4. Show (legacy)
 
-**URL:**
-
-```/transcripts/show/:transcript_id```
-
-**Description:**
-
-Client is redirected to location of a xml file with the transcript of a previously uploaded audio.
-
-**Method:**
-
-```GET```
-
-
-**Success Response:**
-
-Response body is empty.
-
-A redirect to the location of the transcript file with xml format.
-When following the redirect, clients must not provide the authorization header given to the GET endpoint.
-The authorization header is required in the first request but will cause the second request to fail.
-
-**Error Response:**
-
-* Status 404: Transcript with id <transcript_id> belonging to this client was not found.
-
-* Status 412: Transcript does not have status "ready" yet.
-
-* Status 401: API key not authorized to access this resource.
-
-* Status 403: 
-
-    * Authorization header is missing.
-    * Authorization header has incorrect format. see [[Authentication and Authorization|Authentication and Authorization]].
-
-
-* Status 500: Unknown server error.
-
-## 5. List
+## 4. List
 
 **URL:**
 
